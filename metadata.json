@@ -1,0 +1,8 @@
+{
+  "name": "TalentMatch AI",
+  "description": "Smart Resume Screening and Candidate Matching System prototype modeled on Orane's recruitment workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
